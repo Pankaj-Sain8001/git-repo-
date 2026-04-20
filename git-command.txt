@@ -1,0 +1,16 @@
+ git add testing.py
+ git status
+ git rm --cached testing.py
+ git status
+ git add .
+ ls
+ git status
+ git commit added testing.py
+ git commit -m "added testing file\nls
+ git commit -m "added testing files"
+ git status
+ ls
+ rm testing.py
+ ls
+ git status
+ git restore testing.py
